@@ -2,22 +2,33 @@ Welcome to the Wardrobe-Wizard wiki!
 
 
 ## Project Overview
-This is where you would provide a brief description of the project, at most 2 paragraphs.  Describe what is the problem you are trying to solve and how your solution will address the problem.  Describe what success looks like for this project.
+
+Our project is a personal wardrobe management system that streamlines and enhances users' interaction with their clothing collection. This intuitive system empowers users to effortlessly curate their virtual "closet" by adding, editing, and removing items while providing specifications such as type, color, style, and size. 
+One standout feature is the system's ability to cater to various occasions. Users can specify the type of event they will attend (including weather and season), and the system will generate outfit suggestions for that outing based on the clothes they have. To ensure wardrobe efficiency and style diversity, the app tracks what users have worn, preventing outfit duplication and piece overuse within a specified period. This promotes variety in outfit choices and maximizes the utilization of each clothing piece. 
+Wardrobe Wizard saves time and provides users with a stylish and curated wardrobe experience. The system optimizes the user's wardrobe by providing tailored outfit suggestions and managing the rotation of worn items, offering a hassle-free approach to maintaining a fashionable and well-utilized collection.
+
 
 ## Roles
 
 The roles vary for each type of product and, for small project teams, folks will serve multiple roles.  Provide first names of the individuals that will take on each role.  This is a list of common roles:
 
-- Project Lead:
+
+Jiayin Huang (Front end developer, back end function helper)
+Burke Perrotta (Front End/Back End)
+Riya Divakaran (Quality Assurance/Tester, Data-Scientist/Analyst)
+Paula Diaz Silva ( Project lead - Software Engineer) 
+
+
+- Project Lead: Paula A. Diaz 
 - Project Manager:
 - Development Lead:
-- Architect:
-- Developers:
+- Architect: Paula A. Diaz 
+- Developers: Burke Perrotta (Front End/Back End) - Jiayin Huang (Front end developer, back end function helper)
 - DevOps lead:
-- Test Lead:
-- UX Designer:
+- Test Lead: Riya Divakaran 
+- UX Designer: Riya Divakaran 
 - Risk Management:
-- Requirements Engineer:
+- Requirements Engineer: Paula A. Diaz 
 
 ## Communications Plan
 
