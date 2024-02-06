@@ -44,11 +44,18 @@ Status meetings are meetings where the project manager and/or project leader rep
 
 ## Timeline and Milestones
 
-Look forward for the next 10 to 13 weeks and plan out a set of target milestones (estimated) that the team expects to meet over the duration of the project, culminating in the final presentation at the end of the semester.
+- **Weeks 1-2:** Project kickoff, finalizing project scope, and initial research.
+- **Weeks 3-4:** Completion of requirements gathering and system design. Begin development of the core algorithm.
+- **Weeks 5-6:** Development focus on the front-end interface and integration with the back-end algorithm.
+- **Weeks 7-8:** Initial testing phase, focusing on bug fixes and user experience improvements.
+- **Weeks 9-10:** Final testing, user acceptance testing (UAT), and preparation for the project presentation.
+- **End of Week 10:** Final project presentation and review.
 
 ## Risks
-Describe any risks that you see for this project, and how they will be track and monitored.
 
-## Assumptions 
-State any assumptions you have about this project.
+A significant risk involves handling users' privacy data, including preferences and wardrobe items, requiring stringent data security measures. We plan to implement robust encryption and access controls to mitigate this risk. Regular security audits and compliance checks will be conducted to ensure data protection.
+
+## Assumptions
+
+We assume that users will be willing to input detailed information about their wardrobe and preferences to receive personalized recommendations. Additionally, we are assuming that we can develop a scalable algorithm capable of learning from user feedback to improve over time. Lastly, we assume that access to real-time weather data and integration with third-party APIs will be feasible throughout the project's development.
 
