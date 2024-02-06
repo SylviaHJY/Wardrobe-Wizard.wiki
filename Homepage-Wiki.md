@@ -1,4 +1,4 @@
-Welcome to the Wardrobe-Wizard wiki!
+# # ## ## Welcome to the Wardrobe-Wizard wiki!
 
 
 ## Project Overview
@@ -19,15 +19,14 @@ Riya Divakaran (Quality Assurance/Tester, Data-Scientist/Analyst)
 Paula Diaz Silva ( Project lead - Software Engineer) 
 
 
-- Project Lead: Paula A. Diaz 
-- Project Manager:
-- Development Lead:
+- Project Lead- Project Manager: Paula A. Diaz 
+- Development Lead:Jiayin Huang 
 - Architect: Paula A. Diaz 
 - Developers: Burke Perrotta (Front End/Back End) - Jiayin Huang (Front end developer, back end function helper)
-- DevOps lead:
+- DevOps lead: Burke Perrotta 
 - Test Lead: Riya Divakaran 
 - UX Designer: Riya Divakaran 
-- Risk Management:
+- Risk Management:Jiayin Huang 
 - Requirements Engineer: Paula A. Diaz 
 
 ## Communications Plan
