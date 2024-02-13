@@ -56,3 +56,26 @@ Users who use the app to plan and pack outfits for travel, ensuring they have th
 The high-level context diagram illustrates the Wardrobe Wizard system within its environment, showcasing the interactions between the system and external actors such as users and social media platforms. The system is depicted as a single container representing the entire application, interacting with various external entities.
 ### Container Diagram
 The container diagram provides a more detailed view of the Wardrobe Wizard system, breaking it down into containers representing different components such as the front end, back end, database, and external APIs. Each container is annotated with its respective technologies and responsibilities, providing clarity on the system's architecture.
+## Milestones
+### M1: Start, Users Module (03/05)
+* Design database entity
+* Create database and entities
+* Design screens: sign up, login
+* Create user interface for profile creation
+* Design home page and menu
+* Planning and design of inventory module
+### M2: Inventory Module (03/26)
+* Develop inventory module
+* Implement features for managing wardrobe items
+* Enhancements and fixes
+### M3: Inventory Module Fixes and Enhancements - Blog Module (04/09)
+* Address issues and bugs in the inventory module
+* Enhance user experience
+* Integrate blog module
+### M4: Integration with Social Media - Deploy to Azure (04/16)
+* Integrate social media platforms
+* Deploy the application to Azure cloud environment
+### M5: Prepare for Presentation (04/23)
+* Finalize presentation materials
+* Review architecture and solution design
+* Prepare for class presentation
