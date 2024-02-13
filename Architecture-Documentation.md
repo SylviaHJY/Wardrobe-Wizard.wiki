@@ -58,6 +58,8 @@ The high-level context diagram illustrates the Wardrobe Wizard system within its
 
 ### Container Diagram
 The container diagram provides a more detailed view of the Wardrobe Wizard system, breaking it down into containers representing different components such as the front end, back end, database, and external APIs. Each container is annotated with its respective technologies and responsibilities, providing clarity on the system's architecture.
+![WW-Container Diagram](https://github.com/SylviaHJY/Wardrobe-Wizard/assets/123429420/aaa5c4d6-ff30-47b3-b7be-e074b3196e8a)
+
 ## Milestones
 ### M1: Start, Users Module (03/05)
 * Design database entity
