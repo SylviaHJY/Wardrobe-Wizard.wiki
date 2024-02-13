@@ -40,8 +40,19 @@ Users who use the app to plan and pack outfits for travel, ensuring they have th
 
 
 ## Technology Stack
-## Languages
-## Tools
-## Infrastructure
+### Languages
+* HTML
+* JavaScript
+* CSS
+### Tools
+* React (Front End)
+* Python, Node.js (Back End)
+* MongoDB, Firebase (Database)
+* APIs
+### Infrastructure
+* Hosting: AWS, Azure
 ## Solution Design
-## High-level Context view
+### High-level Context View
+The high-level context diagram illustrates the Wardrobe Wizard system within its environment, showcasing the interactions between the system and external actors such as users and social media platforms. The system is depicted as a single container representing the entire application, interacting with various external entities.
+### Container Diagram
+The container diagram provides a more detailed view of the Wardrobe Wizard system, breaking it down into containers representing different components such as the front end, back end, database, and external APIs. Each container is annotated with its respective technologies and responsibilities, providing clarity on the system's architecture.
