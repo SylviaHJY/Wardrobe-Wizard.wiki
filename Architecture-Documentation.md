@@ -2,29 +2,40 @@
 ## Overview
 Wardrobe Wizard is a personal wardrobe management system designed to streamline and enhance users' interaction with their clothing collection. The system empowers users to effortlessly curate their virtual "closet" by adding, editing, and removing items while providing specifications such as type, color, style, and size.
 
-The application is an online web app that allows users to mix and match clothing, create outfits, and share their looks with the community. It caters to a diverse range of users 
+The application is an online web app that allows users to mix and match clothing, create outfits, and share their looks with the community. It caters to a diverse range of users like - 
 ### Type of users:
-**Fashion Enthusiasts:**
+
+**1. Fashion Enthusiasts:**
 Users are keenly interested in fashion trends and styles and experimenting with different looks.
-**Personal Stylists:**
+
+**2. Personal Stylists:**
 Professional or amateur stylists who use the app to plan outfits for clients or showcase their styling skills.
-**Shopaholics:**
+
+**3. Shopaholics:**
 Users who enjoy shopping use the app to plan and organize their purchases virtually.
-**Social Influencers:**
+
+**4. Social Influencers:**
 Individuals who have a significant social media following and use the app to share their curated outfits with their audience.
-**Closet Organizers:**
+
+**5. Closet Organizers:**
 Users who want to manage and organize their wardrobe efficiently, keeping track of clothing items and creating a digital inventory.
-**Trend Seekers:**
+
+**6. Trend Seekers:**
 Users who are always on the lookout for the latest fashion trends and use the app for inspiration and trend discovery.
-**Fashion Bloggers:**
+
+**7. Fashion Bloggers:**
 Bloggers and content creators in the fashion industry use the app to create engaging content for their audience.
-**Event Planners:**
+
+**8. Event Planners:**
 Users prepare for specific events or occasions and use the app to plan and visualize outfits for those events.
-**Community Seekers:**
+
+**9. Community Seekers:**
 Users who appreciate the community aspect of the app, sharing their outfits, and seeking inspiration from others.
-**Budget-Conscious Shoppers:**
+
+**10. Budget-Conscious Shoppers:**
 Users who want to plan their outfits and purchases thoughtfully, considering budget constraints and getting the most out of their wardrobe.
-**Travel Enthusiasts:**
+
+**11. Travel Enthusiasts:**
 Users who use the app to plan and pack outfits for travel, ensuring they have the proper clothing for different destinations and activities.
 
 
