@@ -96,4 +96,14 @@ The container diagram provides a more detailed view of the Wardrobe Wizard syste
 | Performance | MTBF Percentage H/H | Mean Time Between Failures shall exceed 600 hours. |
 | Maintainability - Portability | Average Time to Complete Upgrades H/H | MTTR = 6 hours MAX a year. |
 | Reliability | Error Logging | The system shall detect and log errors by log level: fatal, informational, and warning, and save and display them to the super admin user. |
+## Assumptions
+* Wardrobe Wizard will follow a client-server architecture with front and back end components
+* The front end is expected to be developed in React, HTML, JavaScript (JS), jQuery, and CSS.
+* The back end is expected to be created in Python or Node.js
+* The database is expected to leverage Firebase or MongoDB
+* Our app will be hosted on  AWS or Azure (likely Azure)
+* Functional requirements that will be accomplished over the course of the semester include closet curation, outfit generation (+ weather and occasion tracking), wardrobe utilization, and outfit visualization.
+* The app is expected to integrate with outside systems to help with outfit generation
+* The architecture will address non-functional requirements such usability,  security, and accessibility
+* The app will include online documentation and help for users
 
