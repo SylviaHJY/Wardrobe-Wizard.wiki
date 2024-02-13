@@ -54,6 +54,8 @@ Users who use the app to plan and pack outfits for travel, ensuring they have th
 ## Solution Design
 ### High-level Context View
 The high-level context diagram illustrates the Wardrobe Wizard system within its environment, showcasing the interactions between the system and external actors such as users and social media platforms. The system is depicted as a single container representing the entire application, interacting with various external entities.
+![WW-Context Diagram](https://github.com/SylviaHJY/Wardrobe-Wizard/assets/123429420/f02325f1-9ed9-4036-9a92-82d35ac8427b)
+
 ### Container Diagram
 The container diagram provides a more detailed view of the Wardrobe Wizard system, breaking it down into containers representing different components such as the front end, back end, database, and external APIs. Each container is annotated with its respective technologies and responsibilities, providing clarity on the system's architecture.
 ## Milestones
