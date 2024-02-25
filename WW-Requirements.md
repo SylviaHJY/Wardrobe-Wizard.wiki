@@ -39,7 +39,7 @@
 **Notifications:**
 * As a user, I want to receive notifications about upcoming events, seasonal changes, or reminders to wear certain items (maybe).
 
-** Calendar Integration:**
+**Calendar Integration:**
 * As a user, I want to plan outfits for specific dates or events using a calendar feature.
 
 **User Feedback:**
