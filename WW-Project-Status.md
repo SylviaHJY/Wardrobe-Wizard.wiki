@@ -85,7 +85,7 @@ describe the overall status of the project, for example:
  The project is on its early stage, sprint One. We are reviewing the items that have been completed from the back-end prospective and working on developing design mockups for front end to catch up with backend. 
 
 Front-End Report: 
-Register, Login, Forgot Password, upload clothes, and clothes inventory features are available on frontend, but do need add some more CSS design.
+Register, Login, Forgot Password, upload clothes, and clothes inventory features are available on frontend, but do need add some more CSS design. The CSS will be based on mockups that have been created and updated based on the feedback of the team.
 
 ## Team Status Summary:
 describe here in general what the team is focused on.  For example:
@@ -100,7 +100,7 @@ We started and assigned CI/CD pipeline research based on our team roles. We also
 
 ## Team Goals for the upcoming week: 
 describe what are the goals of the team in the upcoming week, for example:
-- Finish FE mockups, present to the team and approved. 
+- Get team feedback on the updated FE mockups. 
 - Start writing front end code base on mockups 
 - Continue to research CI/CD pipeline implementation. 
 - Writing non functional requirements 
@@ -118,14 +118,14 @@ describe what the team members are working on in the past week, how they are pro
 
   **Next week:** Try to implement Weather API
 
-* **Burke**: Worked on the Enhancing the product detail gathering.
+* **Burke**: Created a wireframe for the development of front end mockups. Updated the front end mockups based on team feedback to Riya's initial mockups
 
-  **Next week:**  Continue Writing unit tests and deploy the Enhancing the product detail gathering endpoint on staging.
+  **Next week:**  Begin Writing the codebase for the front end CSS.
 
-* ****Riya: Manually testing the application.
+* ****Riya: Manually testing the application. Created the initial set of mockups based on wireframe.
 
   **Next week:** Resolve the issue that occurred on the pipeline. Then continue monitoring the pipelines and manual testing the 
-                 application.
+                 application. Assist with CSS creation.
 
 ## Past week team activities:
 describe what the team activities were (meetings, discussions, etc.)
