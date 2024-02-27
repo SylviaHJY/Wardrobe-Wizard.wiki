@@ -112,7 +112,7 @@ describe what the team members are working on in the past week, how they are pro
 
 * **Paula**: Working on the expense report feature. Writing unit testing.
     
-  **Next week:** * Pair programming & debugging (Paula & Leona) TBD, work on non functional requirements 
+  **Next week:** * Pair programming & debugging TBD, work on non functional requirements 
 
 * **Leona**: Implement Register, Login, Forgot Password, upload clothes, and clothes inventory features
 
