@@ -114,7 +114,7 @@ describe what the team members are working on in the past week, how they are pro
     
   **Next week:** * Pair programming & debugging TBD, work on non functional requirements 
 
-* **Leona**: Implement Register, Login, Forgot Password, upload clothes, and clothes inventory features
+* **Leona**: Implemented Register, Login, Forgot Password, upload clothes, and clothes inventory features
 
   **Next week:** Try to implement Weather API
 
