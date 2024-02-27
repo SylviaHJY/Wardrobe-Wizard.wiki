@@ -85,7 +85,7 @@ describe the overall status of the project, for example:
  The project is on its early stage, sprint One. We are reviewing the items that have been completed from the back-end prospective and working on developing design mockups for front end to catch up with backend. 
 
 Front-End Report: 
-
+Register, Login, Forgot Password, upload clothes, and clothes inventory features are available on frontend, but do need add some more CSS design.
 
 ## Team Status Summary:
 describe here in general what the team is focused on.  For example:
@@ -114,9 +114,9 @@ describe what the team members are working on in the past week, how they are pro
     
   **Next week:** * Pair programming & debugging (Paula & Leona) TBD, work on non functional requirements 
 
-* **Leona**: Bug solving and writing unit test.
+* **Leona**: Implement Register, Login, Forgot Password, upload clothes, and clothes inventory features
 
-  **Next week:** Continue Writing unit tests and Bug fixing.
+  **Next week:** Try to implement Weather API
 
 * **Burke**: Worked on the Enhancing the product detail gathering.
 
