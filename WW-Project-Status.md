@@ -75,7 +75,24 @@ We started and assigned CI/CD pipeline research based on our team roles. We also
                  application. Assist with CSS creation.
 
 
+## Past week team activities:
 
+
+* We are all discussing and finalizing the technology choice. 
+* We all discussed color theme for the application and mockup designs 
+* We all acquired API keys for the photo background removal functionality.
+* We wrote up functional requirements and discussed what could be accomplished in the next five sprints. 
+* We posted functional requirements on the GitHub Wiki. 
+* Riya and Burke met to discuss Front-end mockups and work on them. 
+* They have yet to share their output with the rest of the team.
+* We started working on Milestone One issues: 
+
+** Registration for the app 
+** User Sign in 
+** Upload pictures of clothing 
+** Categorize clothing to manage the wardrobe.
+
+* Working group meeting (ALL) 02/23/2024
 
 
 
