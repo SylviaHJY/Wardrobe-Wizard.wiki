@@ -69,7 +69,7 @@ We started and assigned CI/CD pipeline research based on our team roles. We also
 
   **Next week:**  Begin Writing the codebase for the front end CSS.
 
-* **Riya: Manually testing the application. Created the initial set of mockups based on wireframe.
+* **Riya**: Manually testing the application. Created the initial set of mockups based on wireframe.
 
   **Next week:** Resolve the issue that occurred on the pipeline. Then continue monitoring the pipelines and manual testing the 
                  application. Assist with CSS creation.
