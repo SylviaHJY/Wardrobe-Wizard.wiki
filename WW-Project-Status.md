@@ -44,5 +44,39 @@ Our technical lead implemented a new API to implement the background removal fun
 We started and assigned CI/CD pipeline research based on our team roles. We also had the general task this week to have the code running locally. 
 
 
+# Team Goals for the upcoming week: 
+
+
+- Get team feedback on the updated FE mockups. 
+- Start writing front end code base on mockups 
+- Continue to research CI/CD pipeline implementation. 
+- Writing non functional requirements 
+- Working on the board and creating milestone two and corresponding issues. 
+- Meet up with the professor.
+
+
+## Individual Team Member Status:
+
+* **Paula**: Working on the expense report feature. Writing unit testing.
+    
+  **Next week:** * Pair programming & debugging TBD, work on non functional requirements 
+
+* **Leona**: Implemented Register, Login, Forgot Password, upload clothes, and clothes inventory features
+
+  **Next week:** Try to implement Weather API
+
+* **Burke**: Created a wireframe for the development of front end mockups. Updated the front end mockups based on team feedback to Riya's initial mockups
+
+  **Next week:**  Begin Writing the codebase for the front end CSS.
+
+* ****Riya: Manually testing the application. Created the initial set of mockups based on wireframe.
+
+  **Next week:** Resolve the issue that occurred on the pipeline. Then continue monitoring the pipelines and manual testing the 
+                 application. Assist with CSS creation.
+
+
+
+
+
 
 
