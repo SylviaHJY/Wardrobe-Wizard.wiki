@@ -6,8 +6,6 @@
 Personal wardrobe management system that streamlines and enhances users' interaction with their clothing collection. 
 
 
-
-
 | Status | Symbol | 
 |:--|:--|
 | Completed | ✅ |
@@ -17,54 +15,23 @@ Personal wardrobe management system that streamlines and enhances users' interac
 
 **Major Project Feature % completed to date**
 
-include here the list of major features of the project that are in scope to be completed by the end of the semester.  
+| Feature | Status | Completion Percentage |
+|Sign up and Login Page|✅|100% |
 
-**User Authentication and Authorization:**
-*  As a user, I want to create an account to log in and access the wardrobe management system securely. Completed | ✅ |
-*  As a user, I want to log in with my credentials to access my personalized wardrobe. Completed | ✅ |
-* As an administrator, I want to manage user roles and permissions to control access to certain features.| Pending | ⛔️ |
+Sign up and Login Page
+User profile Management
+Wardrobe Management 
+Outfit Planning
+Virtual closet
+Search and Filtering
+Recommendations and trends
+Community Features
+Notification 
+Calendar Integration
+User Feedback
+Help and support
 
 
-**User Profile:**
-* As a user, I want to update my personal information and preferences in my profile settings. | In Progress | 🔶 |
-* As a user, I want to manage my account settings, including password changes and email updates. | Pending | ⛔️ |
-
-
-**Wardrobe Management:**
-* As a user, I want to add a new clothing item with categories, color, size, brand, style, and season details.  | In Progress | 🔶 |
-* As a user, I want to edit the details of an existing clothing item in my wardrobe. | In Progress | 🔶 |
-* As a user, I want to delete a clothing item from my wardrobe. | Pending | ⛔️ |
-
-**Outfit Planning:**
-* As a user, I want to create a new outfit using items from my wardrobe. | In Progress | 🔶 |
-* As a user, I want to edit the details of an existing outfit. | In Progress | 🔶 |
-* As a user, I want to delete an outfit.| Pending | ⛔️ |
-
-**Virtual Closet:**
-* As a user, I want to view a virtual representation of my closet, organized by categories, colors, or other criteria.  | In Progress | 🔶 |
-
-**Search and Filtering:**
-
-* As a user, I want to search for specific clothing items in my wardrobe. | Pending | ⛔️ |
-* As a user, I want to filter my wardrobe items based on category, color, or season attributes. | Pending | ⛔️ |
-
-**Recommendations and Trends:**
-* As a user, I want to receive outfit recommendations based on my existing wardrobe and current fashion trends. | Pending | ⛔️ |
-
-**Community Features:**
-* As a user, I want to share my outfits with the community. | Pending | ⛔️ |
-
-**Notifications:**
-* As a user, I want to receive notifications about upcoming events, seasonal changes, or reminders to wear certain items (maybe). | Pending | ⛔️ |
-
-**Calendar Integration:**
-* As a user, I want to plan outfits for specific dates or events using a calendar feature. | Pending | ⛔️ |
-
-**User Feedback:**
-* As a user, I want to provide feedback on the application and report issues.| Pending | ⛔️ |
-
-**Help and Support:**
-* As a user, I want access to a help section or support feature to assist with common questions or issues.| Pending | ⛔️ |
 
 
 | Feature | Status | Completion Percentage |
