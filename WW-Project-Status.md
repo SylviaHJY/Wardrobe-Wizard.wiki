@@ -18,19 +18,29 @@ Personal wardrobe management system that streamlines and enhances users' interac
 | Feature | Status | Completion Percentage |
 |:--|:--|
 |Sign up and Login Page|✅|100% |
-
-Sign up and Login Page
+|:--|:--|
 User profile Management
+|:--|:--|
 Wardrobe Management 
+|:--|:--|
 Outfit Planning
+|:--|:--|
 Virtual closet
+|:--|:--|
 Search and Filtering
+|:--|:--|
 Recommendations and trends
+|:--|:--|
 Community Features
+|:--|:--|
 Notification 
+|:--|:--|
 Calendar Integration
+|:--|:--|
 User Feedback
+|:--|:--|
 Help and support
+|:--|:--|
 
 
 
