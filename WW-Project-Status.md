@@ -18,6 +18,8 @@ Personal wardrobe management system that streamlines and enhances users' interac
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
 User profile Management| ✅ | 100% |
-Wardrobe Management | 🔶 | 30%
+Wardrobe Management | 🔶 | 30% |
+Outfit Planning | ⛔️ | 0% |
+
 
 
