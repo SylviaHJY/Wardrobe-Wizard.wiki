@@ -20,6 +20,12 @@ Personal wardrobe management system that streamlines and enhances users' interac
 User profile Management| ✅ | 100% |
 Wardrobe Management | 🔶 | 30% |
 Outfit Planning | ⛔️ | 0% |
+Virtual closet  | 🔶 | 10% |
+Search and Filtering | ⛔️ | 0% |
+Recommendations and trends | ⛔️ | 0% |
+Notification | ⛔️ | 0% |
+User Feedback | ⛔️ | 0% |
+Help and support | ⛔️ | 0% |
 
 
 
