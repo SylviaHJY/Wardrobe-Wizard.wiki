@@ -97,7 +97,6 @@ We started and assigned CI/CD pipeline research based on our team roles. We also
 
 
 ## Team Project Decisions:
-describe any major decisions taken by the team in the past week
 
 * Our technical lead commented we will not be using python and that this decision will be discussed with the professor. 
 
