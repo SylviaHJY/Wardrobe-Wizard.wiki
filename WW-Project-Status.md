@@ -15,6 +15,4 @@ Personal wardrobe management system that streamlines and enhances users' interac
 
 **Major Project Feature % completed to date**
 
-| Feature | Status | Completion Percentage |
-|:--|:--|
-|Sign up and Login Page|✅|100% |
+
