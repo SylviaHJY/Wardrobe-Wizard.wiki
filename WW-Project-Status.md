@@ -27,5 +27,9 @@ Notification | ⛔️ | 0% |
 User Feedback | ⛔️ | 0% |
 Help and support | ⛔️ | 0% |
 
+## Current Project Status Summary:   (indicate here if the overall project is GREEN, AMBER or RED)
 
+The project is on its early stage, sprint One. We are reviewing the items that have been completed from the back-end prospective and working on developing design mockups for front end to catch up with backend. 
 
+Front-End Report: 
+Register, Login, Forgot Password, upload clothes, and clothes inventory features are available on frontend, but do need add some more CSS design. The CSS will be based on mockups that have been created and updated based on the feedback of the team.
