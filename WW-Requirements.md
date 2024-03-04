@@ -56,8 +56,8 @@
 
 
 **Performance:**
-*Response Time: The system should respond to user interactions within 2 seconds on average.
-*Scalability: The system should handle a simultaneous load of at least 1000 users without significant degradation in performance.
+* Response Time: The system should respond to user interactions within 2 seconds on average.
+* Scalability: The system should handle a simultaneous load of at least 1000 users without significant degradation in performance.
 
 **Reliability:**
 *Availability: The system should have 99.9% uptime, allowing for scheduled maintenance.
