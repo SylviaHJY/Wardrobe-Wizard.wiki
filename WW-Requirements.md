@@ -58,9 +58,11 @@
 **Performance:**
 *Response Time: The system should respond to user interactions within 2 seconds on average.
 *Scalability: The system should handle a simultaneous load of at least 1000 users without significant degradation in performance.
+
 **Reliability:**
 *Availability: The system should have 99.9% uptime, allowing for scheduled maintenance.
 *Fault Tolerance: The system should continue to function correctly in the event of a server failure.
+
 **Security:**
 Data Encryption: User data should be encrypted during transmission and storage.
 *Access Control: User authentication and authorization mechanisms should be implemented securely.
