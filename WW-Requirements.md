@@ -53,3 +53,57 @@
 
 
 ## Non Functional Requirements
+
+
+**Performance:**
+*Response Time: The system should respond to user interactions within 2 seconds on average.
+*Scalability: The system should handle a simultaneous load of at least 1000 users without significant degradation in performance.
+**Reliability:**
+*Availability: The system should have 99.9% uptime, allowing for scheduled maintenance.
+*Fault Tolerance: The system should continue to function correctly in the event of a server failure.
+**Security:**
+Data Encryption: User data should be encrypted during transmission and storage.
+*Access Control: User authentication and authorization mechanisms should be implemented securely.
+*Audit Trail: Maintain an audit trail to track user activities and system changes.
+**Usability:**
+*User Interface Responsiveness: The user interface should be responsive and provide a smooth user experience on various devices and screen sizes.
+*Accessibility: The system should adhere to accessibility standards to accommodate users with disabilities.
+**Scalability:**
+*Horizontal Scalability: The system should be designed to scale horizontally to accommodate a growing number of users and items in the wardrobe.
+**Maintainability:**
+*Code Maintainability: Code should be well-documented, modular, and follow best practices to facilitate future maintenance.
+*System Updates: The system should support seamless updates without significant downtime.
+**Interoperability:**
+API Compatibility: Provide a well-documented API to allow potential integration with other systems or third-party applications.
+**Data Management:**
+*Backup and Recovery: Regularly backup user data and implement a reliable recovery process in case of data loss.
+**Compliance:**
+*Regulatory Compliance: Ensure compliance with relevant data protection and privacy regulations.
+**Integration:**
+*Third-Party Integrations: The system should support integration with popular external platforms for shopping suggestions.
+**Capacity:**
+*Storage Capacity: The system should be able to handle a large number of clothing items and user profiles without performance degradation.
+**Load Testing:**
+Performance under Load: Conduct regular load testing to ensure the system can handle peak usage without crashing or slowing down.
+**Mobile Responsiveness:**
+*Mobile Compatibility: The mobile version of the application should be compatible with various mobile devices and browsers.
+**Feedback Mechanism:**
+User Feedback Processing: Implement a mechanism for collecting and processing user feedback for continuous improvement.
+**Training and Documentation:**
+*User Documentation: Provide comprehensive user documentation and tutorials to assist users in understanding and utilizing the system effectively.
+**Error Handling:**
+*Graceful Error Handling: The system should provide clear and user-friendly error messages in case of failures or invalid inputs.
+**Cost:**
+*Operational Costs: Minimize operational costs related to hosting, maintenance, and ongoing development.
+**Environmental Considerations:**
+Energy Efficiency: Optimize the system for energy efficiency, considering environmental impact.
+**ADA complaint**
+*The system should be ADA compliant.
+
+
+
+
+
+
+
+
