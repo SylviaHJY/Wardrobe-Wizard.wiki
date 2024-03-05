@@ -1,4 +1,4 @@
-# # ## ## Welcome to the Wardrobe-Wizard wiki!
+#  Welcome to the Wardrobe-Wizard wiki!
 
 
 ## Project Overview
