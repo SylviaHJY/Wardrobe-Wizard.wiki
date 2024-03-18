@@ -79,9 +79,9 @@ We continue to research CI/CD pipeline implementation based on our team roles.
     
   **Next week:** * Finish Home Page, meet up with Riya to review CI/CD implementation. 
 
-* **Leona**: Implemented Register, Login, Forgot Password, upload clothes, and clothes inventory features
+* **Leona**: Implemented Weater API, moved background removal feature from frontend to backend using remove bg library in Python with Flask to  built endpoints to interact with frontend. Refined ReadME file.
 
-  **Next week:** Try to implement Weather API
+  **Next week:** Improve forget password feature, and try to start "OOTD" feature.
 
 * **Burke**: Created a wireframe for the development of front end mockups. Updated the front end mockups based on team feedback to Riya's initial mockups
 
