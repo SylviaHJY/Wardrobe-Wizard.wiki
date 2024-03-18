@@ -48,6 +48,10 @@ Currently in the process of adding CSS design. The CSS will be based on mockups 
 
 Back-End Report: 
 
+| Feature| Status | Completion Percentage |
+|:--|:--|:-- |
+Remove picture Background | ✅ | 100% |
+Forgot Password | 🔶| 70% |
 
 
 ## Team Status Summary:
