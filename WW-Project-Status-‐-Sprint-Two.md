@@ -28,20 +28,19 @@ User Feedback | ⛔️ | 0% |
 Help and support | ⛔️ | 0% |
 
 
-The project is on its early stage, sprint One. We are reviewing the items that have been completed from the front end prospective. We are analyzing the best approach to start developing the back-end code to catch up with the front end code. 
+The project is on its early stage, sprint Two. We are reviewing the items that have been completed from the front end prospective and adding styling according to the figma files. We started using Flask to add backend functionality to the project. 
 
 Front-End Report: 
-Register, Login, Forgot Password, upload clothes, and clothes inventory features are available on frontend, but do need add some more CSS design. The CSS will be based on mockups that have been created and updated based on the feedback of the team.
+Register, Login, Forgot Password, upload clothes, and clothes inventory features are available on frontend, in the process of adding CSS design. The CSS will be based on mockups that have been created and updated based on the feedback of the team.
 
 
 ## Team Status Summary:
 
-The team will review and assign back-end issues to start developing the backend of the project. 
+The team met up twice during this sprint and assigned issues to each individual. Each team is working on their assigned issues.
 
 
-Our technical lead implemented a new API to implement the background removal function. We don’t need a backend for this feature anymore. But you do need an API key to run the frontend code. This API has a 50 free credits per month limit, meaning that everyone needs their API key, so we could have 200 credits by simply changing API keys.  She helped us to setup our API keys to use this feature locally.
+Our technical lead implemented the background removal function through flask code. Our technical lead added the backend code and we are testing it on our local machines.
 
-Our technical lead implemented the integration of the weather API. 
 
 We started and assigned CI/CD pipeline research based on our team roles. We also had the general task this week to have the code running locally. 
 
@@ -49,16 +48,16 @@ We started and assigned CI/CD pipeline research based on our team roles. We also
 # Team Goals for the upcoming week: 
 
 
-- Get team feedback on the updated FE mockups. 
-- Start writing front end code base on mockups 
+- Continue to improve CSS design on pages 
 - Have a meeting to get a status on  research CI/CD pipeline implementation. 
-- Working on the board and creating milestone two and corresponding issues. 
-- Meet up with the professor.
+- Working on the board and creating milestone three and corresponding issues. 
+- Meet up with the team previous to next week presentation
+
 
 
 ## Individual Team Member Status:
 
-* **Paula**: - Wrote non functional requirements 
+* **Paula**: - Updated board, wrote project status report, arranged team meetings and collaborated on CSS for home page.  
     
   **Next week:** * Pair programming & debugging TBD, meet up with Riya to review CI/CD implementation.
 
@@ -79,19 +78,20 @@ We started and assigned CI/CD pipeline research based on our team roles. We also
 ## Past week team activities:
 
 
-* We discussed  with the team and the professor the technology choice. 
-* We all discussed color theme for the application and mockup designs 
-* We all acquired API keys for the photo background removal functionality.
-* We wrote up functional requirements and discussed what could be accomplished in the next five sprints. 
-* We posted functional requirements on the GitHub Wiki. 
-* We posted non functional requirements on the GitHub Wiki
-* Riya and Burke met to discuss Front-end mockups and work on them. 
-* They have yet to share their output with the rest of the team.
+* We discussed plan work for sprint two. 
+* We reviewed board and assigned issues.
+* Leona, added the background removal function through flask code
+* Riya, Burke and Paula started CSS for current pages to match mock ups 
+
+
 * We started working on Milestone One issues: 
 
-** Registration for the app 
-** User Sign in 
-** Upload pictures of clothing 
+** Background removal function through flask code
+** Registration-CSS for the app 
+** User Sign in-CSS 
+** home page CSS
+** Closet page CSS 
+
 ** Categorize clothing to manage the wardrobe.
 
 * Working group meeting (ALL) 04/09/2024
