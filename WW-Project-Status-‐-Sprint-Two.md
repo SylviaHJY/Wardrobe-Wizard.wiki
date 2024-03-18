@@ -18,9 +18,9 @@ Personal wardrobe management system that streamlines and enhances users' interac
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
 User profile Management| ✅ | 100% |
-Wardrobe Management | 🔶 | 35% |
+Wardrobe Management | 🔶 | 50% |
 Outfit Planning | ⛔️ | 0% |
-Virtual closet  | 🔶 | 20% |
+Virtual closet  | 🔶 | 30% |
 Search and Filtering | ⛔️ | 0% |
 Recommendations and trends | ⛔️ | 0% |
 Notification | ⛔️ | 0% |
@@ -32,16 +32,32 @@ Help and support | ⛔️ | 0% |
 The project is in its early stage, sprint Two. We are reviewing the items completed from the front-end perspective and adding styling according to the Figma files for all the built pages that need style. We started using Flask to add backend functionality to the project; for instance, the remove background functionality was implemented using Flask. We implemented the "delete function" to allow the users to delete items from their wardrobe; our tech lead is implementing the forgot password feature. 
 
 Front-End Report: 
-Register, Login, Forgot Password, upload clothes, and clothes inventory features are available on frontend, in the process of adding CSS design. The CSS will be based on mockups that have been created and updated based on the feedback of the team.
+
+In the process of adding CSS code to the following pages:
+
+
+| Page | Status | Completion Percentage |
+|:--|:--|:-- |
+Register page| ✅ | 100% |
+Login page | ✅ | 100% |
+Forgot password Page | 🔶 | 10% |
+Home page | 🔶 | 90% |
+Closet Page | 🔶 | 50% |
+
+Currently in the process of adding CSS design. The CSS will be based on mockups that have been created and updated based on the feedback of the team.
+
+
+Back-End Report: 
+
 
 
 ## Team Status Summary:
 
-The team met up twice during this sprint and assigned issues to each individual. Each team is working on their assigned issues.
+The team met up twice during this sprint and assigned issues to each individual. 
 
+Each team member is working on their assigned issues(See Front-End Report).
 
 Our technical lead implemented the background removal function through flask code. Our technical lead added the backend code and we are testing it on our local machines.
-
 
 We continue to research CI/CD pipeline implementation based on our team roles.
 
@@ -49,7 +65,8 @@ We continue to research CI/CD pipeline implementation based on our team roles.
 # Team Goals for the upcoming week: 
 
 
-- Finish improving CSS design on pages. 
+- Finish implementing CSS design on pages. 
+- Meet and review mockups responsiveness
 - Have a meeting to get a status on  research CI/CD pipeline implementation. 
 - Working on the board and creating milestone three and corresponding issues. 
 - Meet up with the team previous to next week presentation
@@ -60,7 +77,7 @@ We continue to research CI/CD pipeline implementation based on our team roles.
 
 * **Paula**: - Updated board, wrote project status report, arranged team meetings and collaborated on CSS for home page.  
     
-  **Next week:** * Pair programming & debugging TBD, meet up with Riya to review CI/CD implementation.
+  **Next week:** * Finish Home Page, meet up with Riya to review CI/CD implementation. 
 
 * **Leona**: Implemented Register, Login, Forgot Password, upload clothes, and clothes inventory features
 
@@ -81,10 +98,9 @@ We continue to research CI/CD pipeline implementation based on our team roles.
 
 * We discussed plan work for sprint two. 
 * We reviewed board and assigned issues.
+* Practiced pair programming 
 * Leona, added the background removal function through flask code
 * Riya, Burke and Paula started CSS for current pages to match mock ups 
-
-
 * We started working on Milestone Two issues: 
 
 ** Background removal function through flask code
@@ -92,9 +108,8 @@ We continue to research CI/CD pipeline implementation based on our team roles.
 ** User Sign in-CSS 
 ** home page CSS
 ** Closet page CSS 
-** Categorize clothing to manage the wardrobe.
-** Working group meeting (ALL) 04/09/2024
-
+** Forgot Password functionality 
+** Remove Item from closet
 
 
 ## Team Project Decisions:
