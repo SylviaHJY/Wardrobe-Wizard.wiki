@@ -27,8 +27,9 @@ Notification | ⛔️ | 0% |
 User Feedback | ⛔️ | 0% |
 Help and support | ⛔️ | 0% |
 
+## Current Project Status Summary: 
 
-The project is on its early stage, sprint Two. We are reviewing the items that have been completed from the front end prospective and adding styling according to the figma files. We started using Flask to add backend functionality to the project. 
+The project is in its early stage, sprint Two. We are reviewing the items completed from the front-end perspective and adding styling according to the Figma files for all the built pages that need style. We started using Flask to add backend functionality to the project; for instance, the remove background functionality was implemented using Flask. We implemented the "delete function" to allow the users to delete items from their wardrobe; our tech lead is implementing the forgot password feature. 
 
 Front-End Report: 
 Register, Login, Forgot Password, upload clothes, and clothes inventory features are available on frontend, in the process of adding CSS design. The CSS will be based on mockups that have been created and updated based on the feedback of the team.
@@ -42,13 +43,13 @@ The team met up twice during this sprint and assigned issues to each individual.
 Our technical lead implemented the background removal function through flask code. Our technical lead added the backend code and we are testing it on our local machines.
 
 
-We started and assigned CI/CD pipeline research based on our team roles. We also had the general task this week to have the code running locally. 
+We continue to research CI/CD pipeline implementation based on our team roles.
 
 
 # Team Goals for the upcoming week: 
 
 
-- Continue to improve CSS design on pages 
+- Finish improving CSS design on pages. 
 - Have a meeting to get a status on  research CI/CD pipeline implementation. 
 - Working on the board and creating milestone three and corresponding issues. 
 - Meet up with the team previous to next week presentation
@@ -84,7 +85,7 @@ We started and assigned CI/CD pipeline research based on our team roles. We also
 * Riya, Burke and Paula started CSS for current pages to match mock ups 
 
 
-* We started working on Milestone One issues: 
+* We started working on Milestone Two issues: 
 
 ** Background removal function through flask code
 ** Registration-CSS for the app 
@@ -98,7 +99,6 @@ We started and assigned CI/CD pipeline research based on our team roles. We also
 
 ## Team Project Decisions:
 
-* We will use Flask framework for the implementation of the back end. 
 
 ## Other Comments:
 No other comments
