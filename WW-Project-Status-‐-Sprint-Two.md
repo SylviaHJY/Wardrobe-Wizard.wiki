@@ -40,7 +40,6 @@ In the process of adding CSS code to the following pages:
 |:--|:--|:-- |
 Register page| ✅ | 100% |
 Login page | ✅ | 100% |
-Forgot password Page | 🔶 | 10% |
 Home page | 🔶 | 90% |
 Closet Page | 🔶 | 50% |
 
