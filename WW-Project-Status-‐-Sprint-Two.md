@@ -91,10 +91,8 @@ We started and assigned CI/CD pipeline research based on our team roles. We also
 ** User Sign in-CSS 
 ** home page CSS
 ** Closet page CSS 
-
 ** Categorize clothing to manage the wardrobe.
-
-* Working group meeting (ALL) 04/09/2024
+** Working group meeting (ALL) 04/09/2024
 
 
 
