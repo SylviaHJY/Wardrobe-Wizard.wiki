@@ -103,13 +103,13 @@ We continue to research CI/CD pipeline implementation based on our team roles.
 * Riya, Burke and Paula started CSS for current pages to match mock ups 
 * We started working on Milestone Two issues: 
 
-** Background removal function through flask code
-** Registration-CSS for the app 
-** User Sign in-CSS 
-** home page CSS
-** Closet page CSS 
-** Forgot Password functionality 
-** Remove Item from closet
+* Background removal function through flask code
+* Registration-CSS for the app 
+* User Sign in-CSS 
+* Home page CSS
+* Closet page CSS 
+* Forgot Password functionality 
+* Remove Item from closet
 
 
 ## Team Project Decisions:
