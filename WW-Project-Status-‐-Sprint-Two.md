@@ -90,9 +90,9 @@ We continue to research CI/CD pipeline implementation based on our team roles.
 
   **Next week:**  Wire up added buttons, create basic skeleton and start css for recommendation/ootd page, assist technical lead with backend where needed.
 
-* **Riya**: Manually testing the application. Created the initial set of mockups based on wireframe.
+* **Riya**: Collaborating on CSS for the website. Also Manual checked new update of deleting background of Clothes uploaded. 
 
-  **Next week:** Resolve the issue that occurred on the pipeline. Then continue monitoring the pipelines and manual testing the 
+  **Next week:** Will collaborate with the developing team on background deletion. Then continue monitoring the pipelines and manual testing the 
                  application. Assist with CSS creation.
 
 
