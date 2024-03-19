@@ -45,10 +45,6 @@ Closet Page | 🔶 | 50% |
 
 Currently in the process of adding CSS design. The CSS will be based on the mockups that have been created and updated based on the feedback of the team. As we add more pages, we will utilize our previous .css files and add needed customization based on page functionality; this will create a sleek and consistent look across the entire site. Additionally, the team is working to increase the navigation options on the site, including redirects from the register to the sign-in page if the user already has an account and and from the closet to a recommendation page that we will begin to develop in following sprints.
 
-| Feature| Status | Completion Percentage |
-|:--|:--|:-- |
-Clothing Deletion | ✅ | 100% |
-
 Back-End Report: 
 
 | Feature| Status | Completion Percentage |
