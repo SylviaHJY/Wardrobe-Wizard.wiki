@@ -88,7 +88,7 @@ We continue to research CI/CD pipeline implementation based on our team roles.
 
 * **Burke**: Implemented the delete feature that lets user remove clothes from their closet page, created the initial .css template with header and footer to be used on all further pages, completed the styling on the login and sign-up pages, delegated styling work and assisted where needed. Created buttons to help the user navigate the app more easily. 
 
-  **Next week:**  Wire up added buttons, create basic skeleton and start css for recommendation/ootd page, assist technical lead with backend where needed.
+  **Next week:**  Add footer content, wire up added buttons, create basic skeleton and start css for recommendation/ootd page, assist technical lead with backend where needed.
 
 * **Riya**: Collaborating on CSS for the website. Also Manual checked new update of deleting background of Clothes uploaded. 
 
