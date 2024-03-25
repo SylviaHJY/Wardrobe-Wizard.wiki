@@ -50,7 +50,7 @@ Users who use the app to plan and pack outfits for travel, ensuring they have th
 * MongoDB, Firebase (Database)
 * APIs
 ### Infrastructure
-* Hosting: AWS, Azure
+* Hosting:  Azure
 ## Solution Design
 ### High-level Context View
 The high-level context diagram illustrates the Wardrobe Wizard system within its environment, showcasing the interactions between the system and external actors such as users and social media platforms. The system is depicted as a single container representing the entire application, interacting with various external entities.
