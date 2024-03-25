@@ -97,10 +97,9 @@ We started research for Azure implementation.
 
   **Next week:**  Add footer content, wire up added buttons, create basic skeleton and start css for recommendation/ootd page, assist technical lead with backend where needed.
 
-* **Riya**: Collaborating on CSS for the website. Also Manual checked new update of deleting background of Clothes uploaded. 
+* **Riya**: Added Header and structured the MyCloset page. Also did maual testing of all the new updates by my team. Collaborated with Paula and learned about Devops' role. 
 
-  **Next week:** Will collaborate with the developing team on background deletion. Then continue monitoring the pipelines and manual testing the 
-                 application. Assist with CSS creation.
+  **Next week:** Will continue with studying about further features that we will include and continue helping team with CSS implementation.
 
 
 ## Past week team activities:
