@@ -22,7 +22,8 @@ Paula Diaz Silva ( Project lead - Software Engineer)
 - Project Lead- Project Manager: Paula A. Diaz 
 - Development Lead:Jiayin Huang 
 - Architect: Paula A. Diaz 
-- Developers: Burke Perrotta (Front End/Back End) - Jiayin Huang (Front end developer, back end function helper)
+- Developers: Jiayin Huang (Full stack developer)
+              Burke Perrotta (Front End) 
 - DevOps lead: Burke Perrotta 
 - Test Lead: Riya Divakaran 
 - UX Designer: Riya Divakaran 
