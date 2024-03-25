@@ -89,9 +89,9 @@ We started research for Azure implementation.
     
   **Next week:** * QA Home Page and start page, Review Online Implementation, start the process, Create a Meeting for Sprint 3 issues. 
 
-* **Leona**: Implemented Weather API, moved background removal feature from frontend to backend using remove bg library in Python with Flask to  built endpoints to interact with frontend. Refined ReadMe file.
+* **Leona**: Implemented 'Forgot password' feature. Implemented 'OOTD' feature, works well in both backend & frontend. Design 'OOTD' frontend page. Designed 7 outfit combinations (users can choose 1-6 pieces of clothing to match. The matched clothes will be displayed in the form of suits). Redisgned 'myCloset' page: rearrange the clothes cards so that the size of the cards does not change as the screen size changes, but the number changes. Now the design is responsive.
 
-  **Next week:** Improve forget password feature, and try to start "OOTD" feature.
+  **Next week:** Try to start 'calendar' feature, so that user is able to add outfits to specific date.
 
 * **Burke**: Implemented the delete feature that lets user remove clothes from their closet page, created the initial .css template with header and footer to be used on all further pages, completed the styling on the login and sign-up pages, delegated styling work and assisted where needed. Created buttons to help the user navigate the app more easily. 
 
