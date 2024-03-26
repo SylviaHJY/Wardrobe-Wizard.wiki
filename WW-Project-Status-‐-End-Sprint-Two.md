@@ -90,7 +90,7 @@ We started research for Azure implementation.
     
   **Next week:** * QA Home Page and start page, Review Online Implementation, start the process, Create a Meeting for Sprint 3 issues. 
 
-* **Leona**: Implemented 'Forgot password' feature. Implemented 'OOTD' feature, works well in both backend & frontend. Design 'OOTD' frontend page. Designed 7 outfit combinations (users can choose 1-6 pieces of clothing to match. The matched clothes will be displayed in the form of suits). Redisgned 'myCloset' page: rearrange the clothes cards so that the size of the cards does not change as the screen size changes, but the number changes. Now the design is responsive.
+* **Leona**: Implemented 'Forgot password' feature. Implemented 'OOTD' feature, works well in both backend & frontend. Design 'OOTD' frontend page. Designed 7 outfit combinations (users can choose 1-6 pieces of clothing to match. The matched clothes will be displayed in the form of suits). Redisgned 'myCloset' page: rearrange the clothes cards so that the size of the cards does not change as the screen size changes, but the number changes. Now the design is responsive. Re-organized the hompage categories options drop down.
 
   **Next week:** Try to start 'calendar' feature, so that user is able to add outfits to specific date.
 
