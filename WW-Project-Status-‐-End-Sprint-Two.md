@@ -80,6 +80,7 @@ We started research for Azure implementation.
 - Hold a meeting with Riya to get status on CI/CD Implementation. 
 - Continue developing OOTD feature front-end and back-end
 - Start deployment of application online 
+- Implement calendar feature, so that user is able to add outfits to specific date
 
 
 
@@ -93,11 +94,11 @@ We started research for Azure implementation.
 
   **Next week:** Try to start 'calendar' feature, so that user is able to add outfits to specific date.
 
-* **Burke**: Implemented the delete feature that lets user remove clothes from their closet page, created the initial .css template with header and footer to be used on all further pages, completed the styling on the login and sign-up pages, delegated styling work and assisted where needed. Created buttons to help the user navigate the app more easily. 
+* **Burke**: Implemented the delete feature that lets user remove clothes from their closet page, created the initial .CSS template with header and footer to be used on all further pages, completed the styling on the login and sign-up pages, delegated styling work and assisted where needed. Created buttons to help the user navigate the app more easily. 
 
-  **Next week:**  Add footer content, wire up added buttons, create basic skeleton and start css for recommendation/ootd page, assist technical lead with backend where needed.
+  **Next week:**  Add footer content, wire up added buttons, create basic skeleton and start CSS for recommendation/OOTD page, assist technical lead with backend where needed.
 
-* **Riya**: Added Header and structured the MyCloset page. Also did maual testing of all the new updates by my team. Collaborated with Paula and learned about Devops' role. 
+* **Riya**: Added Header and structured the MyCloset page. Also did manual testing of all the new updates by my team. Collaborated with Paula and learned about DevOps' role. 
 
   **Next week:** Will continue with studying about further features that we will include and continue helping team with CSS implementation.
 
