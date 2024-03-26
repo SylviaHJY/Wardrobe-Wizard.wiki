@@ -94,9 +94,9 @@ We started research for Azure implementation.
 
   **Next week:** Try to start 'calendar' feature, so that user is able to add outfits to specific date.
 
-* **Burke**: Implemented the delete feature that lets user remove clothes from their closet page, created the initial .CSS template with header and footer to be used on all further pages, completed the styling on the login and sign-up pages, delegated styling work and assisted where needed. Created buttons to help the user navigate the app more easily. 
+* **Burke**: Implemented the delete feature that lets user remove clothes from their closet page, created the initial .CSS template with header and footer to be used on all further pages, completed the styling on the login and sign-up pages, delegated styling work and assisted where needed. Fixed the discovered deletion bug, changed styling on cards to make them cleaner and the delete more recognizable to users and began styling work for Outfit Of The Day page.
 
-  **Next week:**  Add footer content, wire up added buttons, create basic skeleton and start CSS for recommendation/OOTD page, assist technical lead with backend where needed.
+  **Next week:**  Add footer content, assist technical lead with backend where needed. Complete OOTD css.
 
 * **Riya**: Added Header and structured the MyCloset page. Also did manual testing of all the new updates by my team. Collaborated with Paula and learned about DevOps' role. 
 
