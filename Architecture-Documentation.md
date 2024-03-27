@@ -79,12 +79,12 @@ The container diagram provides a more detailed view of the Wardrobe Wizard syste
 * Develop inventory module
 * Implement features for managing wardrobe items
 * Enhancements and fixes
-### M3: Inventory Module Fixes and Last Enhancements -  Deploy to Azure  (04/09)
+### M3: Inventory Module Fixes and Last Enhancements -  Deploy to Azure - CI/CD  (04/09)
 * Address issues and bugs in the inventory module
 * Enhance user experience
 * Integrate Calendar
 * Deploy to Azure 
-### M4: Integration with Social Media (04/16)
+### M4: Bug Fixes - Testing (04/16)
 * Integrate social media platforms
 * Final deployment to the application to Azure cloud environment
 * Finalize presentation materials
