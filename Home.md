@@ -49,8 +49,9 @@ Status meetings are meetings where the project manager and/or project leader rep
 - **Weeks 3-4:** Completion of requirements gathering and system design. Begin development of the core algorithm.
 - **Weeks 5-6:** Development focus on the front-end interface and integration with the back-end algorithm.
 - **Weeks 7-8:** Initial testing phase, focusing on bug fixes and user experience improvements.
-- **Weeks 9-10:** Final testing, user acceptance testing (UAT), and preparation for the project presentation.
-- **End of Week 10:** Final project presentation and review.
+- **Weeks 9-10:** Final enhancements added, CI/CD and online deployment.
+- **Weeks 11-12:** Final testing, user acceptance testing (UAT), and preparation for the project presentation.
+- **End of Week 13:** Final project presentation and review.
 
 ## Risks
 
