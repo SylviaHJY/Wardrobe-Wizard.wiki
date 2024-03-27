@@ -44,13 +44,19 @@ Users who use the app to plan and pack outfits for travel, ensuring they have th
 * HTML
 * JavaScript
 * CSS
+* Python, Node.js (Back End)
+
 ### Tools
 * React (Front End)
 * Python, Node.js (Back End)
-* MongoDB, Firebase (Database)
+* Firebase (Database)
+* Figma
+* GitHub
 * APIs
+
 ### Infrastructure
 * Hosting:  Azure
+
 ## Solution Design
 ### High-level Context View
 The high-level context diagram illustrates the Wardrobe Wizard system within its environment, showcasing the interactions between the system and external actors such as users and social media platforms. The system is depicted as a single container representing the entire application, interacting with various external entities.
@@ -73,17 +79,20 @@ The container diagram provides a more detailed view of the Wardrobe Wizard syste
 * Develop inventory module
 * Implement features for managing wardrobe items
 * Enhancements and fixes
-### M3: Inventory Module Fixes and Enhancements - Blog Module (04/09)
+### M3: Inventory Module Fixes and Last Enhancements -  Deploy to Azure  (04/09)
 * Address issues and bugs in the inventory module
 * Enhance user experience
-* Integrate blog module
-### M4: Integration with Social Media - Deploy to Azure (04/16)
+* Integrate Calendar
+* Deploy to Azure 
+### M4: Integration with Social Media (04/16)
 * Integrate social media platforms
-* Deploy the application to Azure cloud environment
-### M5: Prepare for Presentation (04/23)
+* Final deployment to the application to Azure cloud environment
 * Finalize presentation materials
 * Review architecture and solution design
 * Prepare for class presentation
+
+### Prepare for Presentation (04/23)
+
 ## Non-functional Requirements
 | Quality Attribute | Attribute Refinement | ASR |
 | ----------------- | -------------------- | --- |
