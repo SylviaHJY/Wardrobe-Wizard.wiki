@@ -25,19 +25,10 @@
 **Virtual Closet:**
 * As a user, I want to view a virtual representation of my closet, organized by categories, colors, or other criteria.
 
-**Search and Filtering:**
-
-* As a user, I want to search for specific clothing items in my wardrobe.
-* As a user, I want to filter my wardrobe items based on category, color, or season attributes.
 
 **Recommendations and Trends:**
 * As a user, I want to receive outfit recommendations based on my existing wardrobe and current fashion trends.
 
-**Community Features:**
-* As a user, I want to share my outfits with the community.
-
-**Notifications:**
-* As a user, I want to receive notifications about upcoming events, seasonal changes, or reminders to wear certain items (maybe).
 
 **Calendar Integration:**
 * As a user, I want to plan outfits for specific dates or events using a calendar feature.
