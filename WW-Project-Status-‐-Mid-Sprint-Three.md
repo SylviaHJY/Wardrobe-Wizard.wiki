@@ -77,9 +77,9 @@ We started the implementation of the  CI/CD pipeline by creating tests for our b
     
   **Next week:** * Finish test cases for CI/CD implementation, finish and deploy app online. 
 
-* **Leona**: Implemented Weather API, moved background removal feature from frontend to backend using remove bg library in Python with Flask to  built endpoints to interact with frontend. Refined ReadME file.
+* **Leona**: Start to Implement Calendar API. Create Circle CI project.
 
-  **Next week:** Improve forget password feature, and try to start "OOTD" feature.
+  **Next week:** Finish Calendar feature.
 
 * **Burke**: Implemented the delete feature that lets user remove clothes from their closet page, created the initial .css template with header and footer to be used on all further pages, completed the styling on the login and sign-up pages, delegated styling work and assisted where needed. Increased navigation buttons, fixed deletion bug, started both FAQ and support page. 
 
