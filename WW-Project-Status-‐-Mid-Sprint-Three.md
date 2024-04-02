@@ -81,7 +81,7 @@ We started the implementation of the  CI/CD pipeline by creating tests for our b
 
   **Next week:** Improve forget password feature, and try to start "OOTD" feature.
 
-* **Burke**: Implemented the delete feature that lets user remove clothes from their closet page, created the initial .css template with header and footer to be used on all further pages, completed the styling on the login and sign-up pages, delegated styling work and assisted where needed. Increased navigation buttons, started both FAQ and support page. 
+* **Burke**: Implemented the delete feature that lets user remove clothes from their closet page, created the initial .css template with header and footer to be used on all further pages, completed the styling on the login and sign-up pages, delegated styling work and assisted where needed. Increased navigation buttons, fixed deletion bug, started both FAQ and support page. 
 
   **Next week:**  Complete FAQ and support pages, finish footer content, assist with css and backend.
 
