@@ -73,10 +73,9 @@ We focused heavily on creating test cases to start with the CI pipeline integrat
 
   **Next week:**  Finish footer content, assist with CSS and backend.
 
-* **Riya**: Collaborating on CSS for the website. Also Manual checked new update of deleting background of Clothes uploaded. 
+* **Riya**: I've completed writing and running test cases successfully. Furthermore, I've initiated the process of setting up and testing Continuous Integration (CI) within CircleCI, working alongside Paula to ensure its smooth implementation. 
 
-  **Next week:** Will collaborate with the developing team on background deletion. Then continue monitoring the pipelines and manual testing the 
-                 application. Assist with CSS creation.
+  **Next week:** Will  finalize the implementation of CI with Paula's assistance. Additionally, I plan to dedicate time to crafting additional test cases for the project, aiming to enhance its stability and ensure seamless operation.
 
 
 ## Past week team activities:
