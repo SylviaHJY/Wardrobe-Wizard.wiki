@@ -65,9 +65,9 @@ We focused heavily on creating test cases to start with the CI pipeline integrat
     
   **Next week:** * Finish and assist Riya with CI implementation, Improve deployment of app online, add a domain and SSL to make app secure. Deploy latest features online. 
 
-* **Leona**: Start to Implement Calendar API. Create Circle CI project.
+* **Leona**: Almost finished Calendar compoment. Debugged with this component and fixed packages conflicts.
 
-  **Next week:** Finish Calendar feature.
+  **Next week:** Make sure Calendar compoment works.
 
 * **Burke**: Worked towards FAQ and support page completion. 
 
