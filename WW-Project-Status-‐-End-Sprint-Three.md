@@ -21,8 +21,8 @@ User profile Management| ✅ | 100% |
 Wardrobe Management | ✅ | 100% |
 Outfit Planning | 🔶| 70% |
 Virtual closet  | 🔶 | 70% |
-User Feedback | 🔶| 30% |
-Help and support | 🔶 | 50% |
+User Feedback | 70% |
+Help and support | ✅ | 100% |
 Online Deployment | 🔶 | 70% |
 Backend Tests     | 🔶 | 50% |
 CI Deployment | 🔶 | 40% |
@@ -69,9 +69,9 @@ We focused heavily on creating test cases to start with the CI pipeline integrat
 
   **Next week:** Finish Calendar feature.
 
-* **Burke**: Implemented the delete feature that lets user remove clothes from their closet page, created the initial .css template with header and footer to be used on all further pages, completed the styling on the login and sign-up pages, delegated styling work and assisted where needed. Increased navigation buttons, fixed deletion bug, started both FAQ and support page. 
+* **Burke**: Worked towards FAQ and support page completion. 
 
-  **Next week:**  Complete FAQ and support pages, finish footer content, assist with CSS and backend.
+  **Next week:**  Finish footer content, assist with CSS and backend.
 
 * **Riya**: Collaborating on CSS for the website. Also Manual checked new update of deleting background of Clothes uploaded. 
 
