@@ -21,7 +21,7 @@ User profile Management| ✅ | 100% |
 Wardrobe Management | ✅ | 100% |
 Outfit Planning | 🔶| 80% |
 Virtual closet  | 🔶 | 80% |
-User Feedback | 70% |
+User Feedback | 🔶 | 70% |
 Help and support | ✅ | 100% |
 Online Deployment | 🔶 | 80% |
 Backend Tests     | 🔶 | 60% |
@@ -62,6 +62,7 @@ Based on the professor's recommendation last week, the deployment team worked on
 
 
 - Final FE changes or touch ups. 
+- Add a SSL to the online application
 - Fully finish CI/CD pipeline implementation on project's repo. 
 - Add documentation for deployment
 - Work on next week presentation.
@@ -91,22 +92,11 @@ Based on the professor's recommendation last week, the deployment team worked on
 
 ## Past week team activities:
 
+* Assigned week four issues 
+* Worked on new CI-CD implementation
+* Add calendar feature
+* Add user feedback page
 
-* We discussed plan work for sprint two. 
-* We reviewed board and assigned issues.
-* Practiced pair programming 
-* Leona, added the background removal function through flask code
-* Burke added the remove clothing function.
-* Riya, Burke and Paula started CSS for current pages to match mock ups 
-* We started working on Milestone Two issues: 
-
-* Background removal function through flask code
-* Registration-CSS for the app 
-* User Sign in-CSS 
-* Home page CSS
-* Closet page CSS 
-* Forgot Password functionality 
-* Remove Item from closet
 
 
 ## Team Project Decisions:
