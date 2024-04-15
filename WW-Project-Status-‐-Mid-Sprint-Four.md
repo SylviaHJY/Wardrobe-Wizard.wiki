@@ -1,5 +1,5 @@
 # Project Wardrobe Wizard Status Update
-## Mid-Sprint-2
+## Mid-Sprint-4
 ## Date:  2024-04-09 - 2024-04-23
 ## Major Project Feature Summary:
 
@@ -29,12 +29,11 @@ CI Deployment | 🔶 | 50% |
 
 ## Current Project Status Summary: 
 
-The project is in its early stage, sprint Two. We are reviewing the items completed from the front-end perspective and adding styling according to the Figma files for all the built pages that need style. We started using Flask to add backend functionality to the project; for instance, the remove background functionality was implemented using Flask. We implemented the "delete function" to allow the users to delete items from their wardrobe which completes the wardrobe management features; the team also made progress on the forgot password feature and adding buttons that help users navigate the site more smoothly. 
+The project is almost at the final stage, having just concluded Sprint Three. During this phase, we concentrated on completing essential tasks, such as finalizing and integrating a calendar feature into the virtual closet page, setting up the Continuous Integration (CI) pipeline, and deploying the application online based on the professor's recommendations last week. 
 
 Front-End Report: 
 
-In the process of adding CSS code to the following pages:
-
+No major changes done to the front-end during this week. So minor changes will be added next week. 
 
 | Page | Status | Completion Percentage |
 |:--|:--|:-- |
@@ -43,44 +42,38 @@ Login page | ✅ | 100% |
 Home page | 🔶 | 90% |
 Closet Page | 🔶 | 50% |
 
-Currently in the process of adding CSS design. The CSS will be based on the mockups that have been created and updated based on the feedback of the team. As we add more pages, we will utilize our previous .css files and add needed customization based on page functionality; this will create a sleek and consistent look across the entire site. Additionally, the team is working to increase the navigation options on the site, including redirects from the register to the sign-in page if the user already has an account and and from the closet to a recommendation page that we will begin to develop in following sprints.
-
 Back-End Report: 
 
 | Feature| Status | Completion Percentage |
 |:--|:--|:-- |
-Remove picture Background | ✅ | 100% |
-Forgot Password | 🔶| 70% |
 
+Calendar Feature | 🔶| 50% |
 
 ## Team Status Summary:
 
-The team met up twice during this sprint and assigned issues to each individual. More 1 on 1 calls and message threads were used as needed for help. 
+The team assigned issues for sprint four and continued to work on the remaining backlog items. 
 
-Each team member is working on their assigned issues(See Front-End Report).
+Both the backend and frontend worked on the user feedback page and the calendar feature so users can add outfits to their calendars based on dates and weather. 
 
-With the introduction of the backend, the team members have all been testing how the code runs on their local machines and thinking about the expansion of the backend going forward.
-
-We continue to research CI/CD pipeline implementation based on our team roles.
+Based on the professor's recommendation last week, the deployment team worked on improving CI-CD implementation. A DockHub account was created and setup the project to circle CI to build, test and deploy the application online. 
 
 
 # Team Goals for the upcoming week: 
 
 
-- Finish implementing CSS design on pages. 
-- Meet and review mockups responsiveness
-- Have a meeting to get a status on  research CI/CD pipeline implementation. 
-- Working on the board and creating milestone three and corresponding issues. 
-- Meet up with the team previous to next week presentation.
-- Looking for data to aid in the development of the recommendation feature.
+- Final FE changes or touch ups. 
+- Fully finish CI/CD pipeline implementation on project's repo. 
+- Add documentation for deployment
+- Work on next week presentation.
+- Finish feedback and calendar features
 
 
 
 ## Individual Team Member Status:
 
-* **Paula**: - Updated board, wrote project status report, arranged team meetings and collaborated on CSS for home page.  
+* **Paula**: - Updated board for sprint 4 , wrote project status report for sprint 4 , tested new CI-CD implementation in mirror repo to make sure everything runs smoothly to then apply changes to the main repo.  
     
-  **Next week:** * Finish Home Page, meet up with Riya to review CI/CD implementation. 
+  **Next week:** * Finish CI/CD implementation on main repo, create next class presentation, add documentation for CI-CD, create report for last week. 
 
 * **Leona**: Implemented Weather API, moved background removal feature from frontend to backend using remove bg library in Python with Flask to  built endpoints to interact with frontend. Refined ReadME file.
 
