@@ -60,7 +60,7 @@ Back-End Report:
 Remove picture Background | ✅ | 100% |
 Forgot Password |  ✅| 100% |
 OOTD Functionality |  ✅| 100% |
-Calendar Functionality |  ✅| 100% |
+
 
 ## Team Status Summary:
 
