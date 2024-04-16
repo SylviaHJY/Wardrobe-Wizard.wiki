@@ -78,9 +78,7 @@ Based on the professor's recommendation last week, the deployment team worked on
 
 * **Leona**: Implemented Calendar component to track user's outfit history.
 
-  Next week: Go throug the whole project, make sure buggy free, function work well.
-
-  **Next week:** Improve forget password feature, and try to start "OOTD" feature.
+  **Next week:** Go throug the whole project, make sure buggy free, function work well.
 
 * **Burke**: Worked towards FAQ and support page completion and finished footer content. 
 
