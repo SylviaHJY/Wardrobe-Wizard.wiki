@@ -76,7 +76,9 @@ Based on the professor's recommendation last week, the deployment team worked on
     
   **Next week:** * Finish CI/CD implementation on main repo, create next class presentation, add documentation for CI-CD, create report for last week. 
 
-* **Leona**: Implemented Weather API, moved background removal feature from frontend to backend using remove bg library in Python with Flask to  built endpoints to interact with frontend. Refined ReadME file.
+* **Leona**: Implemented Calendar component to track user's outfit history.
+
+  Next week: Go throug the whole project, make sure buggy free, function work well.
 
   **Next week:** Improve forget password feature, and try to start "OOTD" feature.
 
