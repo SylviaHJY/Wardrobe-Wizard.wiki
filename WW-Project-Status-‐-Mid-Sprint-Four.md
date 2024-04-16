@@ -80,9 +80,10 @@ Based on the professor's recommendation last week, the deployment team worked on
 
   **Next week:** Improve forget password feature, and try to start "OOTD" feature.
 
-* **Burke**: Implemented the delete feature that lets user remove clothes from their closet page, created the initial .css template with header and footer to be used on all further pages, completed the styling on the login and sign-up pages, delegated styling work and assisted where needed. Created buttons to help the user navigate the app more easily. Added Footer Content, 
+* **Burke**: Worked towards FAQ and support page completion and finished footer content. 
 
-  **Next week:**  Add footer content, wire up added buttons, create basic skeleton and start css for recommendation/ootd page, assist technical lead with backend where needed.
+  **Next week:**  Fix feedback issue & Update footer.
+
 
 * **Riya**: Collaborating on CSS for the website. Also Manual checked new update of deleting background of Clothes uploaded. 
 
