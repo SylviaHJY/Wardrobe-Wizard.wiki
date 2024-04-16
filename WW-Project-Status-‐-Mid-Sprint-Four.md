@@ -21,7 +21,7 @@ User profile Management| ✅ | 100% |
 Wardrobe Management | ✅ | 100% |
 Outfit Planning | 🔶| 80% |
 Virtual closet  | 🔶 | 80% |
-User Feedback |  | 90% |
+User Feedback | 🔶 | 90% |
 Help and support | ✅ | 100% |
 Online Deployment | 🔶 | 80% |
 Backend Tests     | 🔶 | 60% |
