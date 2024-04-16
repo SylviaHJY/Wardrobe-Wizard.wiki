@@ -73,9 +73,9 @@ As we culminate this phase, we are buoyed by these accomplishments, each serving
     
   **Next week:** * Finish CI/CD implementation on main repo, create next class presentation, add documentation for CI-CD, create report for last week. 
 
-* **Leona**: Implemented Weather API, moved background removal feature from frontend to backend using remove bg library in Python with Flask to  built endpoints to interact with frontend. Refined ReadME file.
+* **Leona**: Implemented Calendar component to track user's outfit history.
 
-  **Next week:** Improve forget password feature, and try to start "OOTD" feature.
+  **Next week:** Go throug the whole project, make sure buggy free, function work well.
 
 * **Burke**: Implemented the delete feature that lets user remove clothes from their closet page, created the initial .css template with header and footer to be used on all further pages, completed the styling on the login and sign-up pages, delegated styling work and assisted where needed. Created buttons to help the user navigate the app more easily. 
 
