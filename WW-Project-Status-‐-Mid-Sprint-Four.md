@@ -21,7 +21,7 @@ User profile Management| ✅ | 100% |
 Wardrobe Management | ✅ | 100% |
 Outfit Planning | 🔶| 80% |
 Virtual closet  | 🔶 | 80% |
-User Feedback | 🔶 | 70% |
+User Feedback |  | 90% |
 Help and support | ✅ | 100% |
 Online Deployment | 🔶 | 80% |
 Backend Tests     | 🔶 | 60% |
@@ -80,7 +80,7 @@ Based on the professor's recommendation last week, the deployment team worked on
 
   **Next week:** Improve forget password feature, and try to start "OOTD" feature.
 
-* **Burke**: Implemented the delete feature that lets user remove clothes from their closet page, created the initial .css template with header and footer to be used on all further pages, completed the styling on the login and sign-up pages, delegated styling work and assisted where needed. Created buttons to help the user navigate the app more easily. 
+* **Burke**: Implemented the delete feature that lets user remove clothes from their closet page, created the initial .css template with header and footer to be used on all further pages, completed the styling on the login and sign-up pages, delegated styling work and assisted where needed. Created buttons to help the user navigate the app more easily. Added Footer Content, 
 
   **Next week:**  Add footer content, wire up added buttons, create basic skeleton and start css for recommendation/ootd page, assist technical lead with backend where needed.
 
