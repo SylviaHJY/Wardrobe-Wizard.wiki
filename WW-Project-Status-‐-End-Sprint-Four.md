@@ -77,14 +77,13 @@ As we culminate this phase, we are buoyed by these accomplishments, each serving
 
   **Next week:** Go throug the whole project, make sure buggy free, function work well.
 
-* **Burke**: Implemented the delete feature that lets user remove clothes from their closet page, created the initial .css template with header and footer to be used on all further pages, completed the styling on the login and sign-up pages, delegated styling work and assisted where needed. Created buttons to help the user navigate the app more easily. 
+* **Burke**: 
 
-  **Next week:**  Add footer content, wire up added buttons, create basic skeleton and start css for recommendation/ootd page, assist technical lead with backend where needed.
+  **Next week:**  
 
-* **Riya**: Collaborating on CSS for the website. Also Manual checked new update of deleting background of Clothes uploaded. 
+* **Riya**: 
 
-  **Next week:** Will collaborate with the developing team on background deletion. Then continue monitoring the pipelines and manual testing the 
-                 application. Assist with CSS creation.
+  **Next week:** 
 
 
 ## Past week team activities:
