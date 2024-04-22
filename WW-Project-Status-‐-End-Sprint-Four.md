@@ -69,9 +69,9 @@ As we culminate this phase, we are buoyed by these accomplishments, each serving
 
 ## Individual Team Member Status:
 
-* **Paula**: - Updated board for sprint 4 , wrote project status report for sprint 4 , tested new CI-CD implementation in mirror repo to make sure everything runs smoothly to then apply changes to the main repo.  
+* **Paula**: - Updated board for  final sprint 4 , wrote project status report for end sprint four, tested new CI-CD implementation main repo. Deployed application online. Purchase DNS and added SSL to application, wrote documentation.
     
-  **Next week:** * Finish CI/CD implementation on main repo, create next class presentation, add documentation for CI-CD, create report for last week. 
+  **Next week:** * Break 
 
 * **Leona**: Implemented Calendar component to track user's outfit history.
 
