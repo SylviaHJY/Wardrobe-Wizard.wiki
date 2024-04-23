@@ -77,7 +77,7 @@ As we culminate this phase, we are buoyed by these accomplishments, each serving
 
   **Next week:** 
 
-* **Burke**: 
+* **Burke**: Finished some lingering bugs with the FAQ and some css.
 
   **Next week:**  
 
