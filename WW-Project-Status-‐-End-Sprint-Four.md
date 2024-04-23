@@ -75,7 +75,7 @@ As we culminate this phase, we are buoyed by these accomplishments, each serving
 
 * **Leona**: Implemented Calendar component to track user's outfit history.
 
-  **Next week:** Go throug the whole project, make sure buggy free, function work well.
+  **Next week:** 
 
 * **Burke**: 
 
